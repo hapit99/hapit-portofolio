@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070a10" />
+  <title>Muhammad Hapit | Hapit.Dev Portfolio</title>
+  <meta name="description" content="Portofolio interaktif Muhammad Hapit Arrafie — Web Developer, Fullstack Developer, UI/UX Designer & Creative Coder (SMK Bina Rahayu • TKJ)." />
+  <meta property="og:title" content="Muhammad Hapit Arrafie | Hapit.Dev Portfolio" />
+  <meta property="og:description" content="Web Developer, Fullstack, UI/UX & Creative Coder — SMK Bina Rahayu (TKJ)." />
+  <meta property="og:image" content="./assets/images/hero-mountain.jpg" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Scroll Progress Bar & Custom Magnetic Cursor -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       CINEMATIC PRELOADER (Mascot + 0%-100% + Split Curtain Reveal)
+       ====================================================================== -->
+  <div class="preloader" id="preloader" aria-live="polite">
+    <div class="preloader-curtain preloader-curtain--top"></div>
+    <div class="preloader-curtain preloader-curtain--bottom"></div>
+    <div class="preloader-core">
+      <svg class="preloader-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M32 8C19.8 8 10 17.6 10 29.8V48c0 3.2 3.8 4.8 6.1 2.6l4.1-3.8c1.6-1.5 4-1.5 5.6 0l3.4 3.2c1.6 1.5 4 1.5 5.6 0l3.4-3.2c1.6-1.5 4-1.5 5.6 0l4.1 3.8c2.3 2.2 6.1.6 6.1-2.6V29.8C54 17.6 44.2 8 32 8z" fill="#FFFFFF"/>
+        <circle cx="24" cy="29" r="3.6" fill="#0F172A"/>
+        <circle cx="40" cy="29" r="3.6" fill="#0F172A"/>
+        <ellipse cx="19" cy="34.5" rx="3.2" ry="1.8" fill="#93C5FD" fill-opacity="0.7"/>
+        <ellipse cx="45" cy="34.5" rx="3.2" ry="1.8" fill="#93C5FD" fill-opacity="0.7"/>
+      </svg>
+      <div class="preloader-brand">Hapit<span>.Dev</span></div>
+      <div class="preloader-pct"><span id="preloader-num">0</span><span class="sign">%</span></div>
+      <div class="preloader-track"><div class="preloader-fill" id="preloader-fill"></div></div>
+      <p class="preloader-sub" data-i18n="preloaderSub">Menyiapkan pengalaman interaktif...</p>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       FLOATING ADAPTIVE GLASS NAVBAR + CUTE BOUNCING MASCOT BUDDY
+       ====================================================================== -->
+  <header class="navbar-wrap">
+    <nav class="navbar-pill" id="navbar-pill" aria-label="Navigasi Utama">
+      <div class="nav-links-wrap" id="nav-links-wrap">
+        <!-- Sliding Blue Active Pill -->
+        <div class="nav-active-pill" id="nav-active-pill" aria-hidden="true"></div>
+        <!-- Cute Bouncing Mascot Riding on Active Tab! -->
+        <div class="nav-mascot" id="nav-mascot" aria-hidden="true">
+          <div class="nav-mascot-inner">
+            <svg viewBox="0 0 48 48" width="34" height="34" fill="none">
+              <path d="M24 5C14.6 5 7 12.4 7 21.8V36c0 2.5 3 3.7 4.7 2l3.1-2.9c1.2-1.1 3.1-1.1 4.3 0l2.7 2.5c1.2 1.1 3.1 1.1 4.3 0l2.7-2.5c1.2-1.1 3.1-1.1 4.3 0l3.1 2.9c1.7 1.7 4.7.5 4.7-2V21.8C41 12.4 33.4 5 24 5z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+              <g class="mascot-pupil">
+                <circle class="eye" cx="18.2" cy="21.5" r="2.8" fill="#0F172A"/>
+                <circle class="eye" cx="29.8" cy="21.5" r="2.8" fill="#0F172A"/>
+              </g>
+              <circle cx="14.2" cy="26" r="2.1" fill="#60A5FA" fill-opacity="0.55"/>
+              <circle cx="33.8" cy="26" r="2.1" fill="#60A5FA" fill-opacity="0.55"/>
+            </svg>
+          </div>
+        </div>
+
+        <a class="nav-link active" href="#home" data-section="home" data-i18n="nav.home">Beranda</a>
+        <a class="nav-link" href="#about" data-section="about" data-i18n="nav.about">Tentang</a>
+        <a class="nav-link" href="#portfolio" data-section="portfolio" data-i18n="nav.portfolio">Portofolio</a>
+        <a class="nav-link" href="#contact" data-section="contact" data-i18n="nav.contact">Kontak</a>
+      </div>
+
+      <span class="nav-divider" aria-hidden="true"></span>
+      <button class="nav-tool-btn" id="lang-toggle" type="button" title="Switch Language (ID / EN)">ID</button>
+      <button class="nav-tool-btn" id="audio-toggle" type="button" aria-label="Toggle Ambient Sound" aria-pressed="false" title="Ambient Sound">
+        <svg class="icon-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+        <svg class="icon-on" style="display:none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         1. CINEMATIC MULTI-LAYER PARALLAX MOUNTAIN HERO
+         ==================================================================== -->
+    <section class="hero-parallax" id="home">
+      <div class="hero-sticky">
+        <!-- Back Layer: Moody Twilight Mountain Summit -->
+        <div class="hero-bg-mountain" id="hero-bg-mountain"></div>
+        <div class="hero-sun-mist" aria-hidden="true"></div>
+        <canvas id="hero-particles" aria-hidden="true"></canvas>
+
+        <!-- Mid Layer (BEHIND Subject!): Rising Giant Display Typography -->
+        <div class="hero-title-layer" id="hero-title-layer">
+          <div class="hero-role-badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.badge">Web Developer • Fullstack • UI/UX • Creative Coder</span>
+          </div>
+          <h1 class="hero-giant-title">
+            <span data-i18n="hero.topLine">WELCOME TO MY</span>
+            <span data-i18n="hero.bottomLine">PORTFOLIO</span>
+          </h1>
+        </div>
+
+        <!-- Front Subject Layer (IN FRONT OF Typography!) -->
+        <div class="hero-subject-layer" id="hero-subject-layer">
+          <img src="./assets/images/hero-subject.png" alt="Muhammad Hapit gazing toward the mountain summit" />
+        </div>
+
+        <!-- Foreground Smooth Organic Framing Foliage Left & Right (Soft DOF Bokeh) -->
+        <div class="hero-foliage hero-foliage--left" id="hero-foliage-left" aria-hidden="true">
+          <svg viewBox="0 0 420 900" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="treeGradL" x1="0" y1="0" x2="1" y2="0.85">
+                <stop offset="0%" stop-color="#04080c" stop-opacity="0.98"/>
+                <stop offset="68%" stop-color="#071214" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#0a1a1c" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="foliageBlurL" x="-20%" y="-10%" width="150%" height="120%">
+                <feGaussianBlur stdDeviation="8"/>
+              </filter>
+            </defs>
+            <g filter="url(#foliageBlurL)">
+              <path d="M-30 -20 H315 C270 55, 225 110, 195 190 C168 265, 130 330, 108 420 C88 505, 132 585, 185 675 C235 760, 295 825, 350 920 H-30 Z" fill="url(#treeGradL)"/>
+              <path d="M-30 460 C45 500, 105 560, 152 640 C205 730, 265 815, 325 920 H-30 Z" fill="#04080d" fill-opacity="0.88"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-foliage hero-foliage--right" id="hero-foliage-right" aria-hidden="true">
+          <svg viewBox="0 0 420 900" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="treeGradR" x1="0" y1="0" x2="1" y2="0.85">
+                <stop offset="0%" stop-color="#04080c" stop-opacity="0.98"/>
+                <stop offset="68%" stop-color="#071214" stop-opacity="0.92"/>
+                <stop offset="100%" stop-color="#0a1a1c" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="foliageBlurR" x="-20%" y="-10%" width="150%" height="120%">
+                <feGaussianBlur stdDeviation="8"/>
+              </filter>
+            </defs>
+            <g filter="url(#foliageBlurR)">
+              <path d="M-30 -20 H315 C270 55, 225 110, 195 190 C168 265, 130 330, 108 420 C88 505, 132 585, 185 675 C235 760, 295 825, 350 920 H-30 Z" fill="url(#treeGradR)"/>
+              <path d="M-30 460 C45 500, 105 560, 152 640 C205 730, 265 815, 325 920 H-30 Z" fill="#04080d" fill-opacity="0.88"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="hero-bottom-fade" aria-hidden="true"></div>
+        <div class="hero-scroll-cue" id="hero-scroll-cue">
+          <div class="scroll-mouse"></div>
+          <span data-i18n="hero.scrollHint">Scroll untuk menjelajah</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. DARK TOPOGRAPHIC ZONE — ABOUT ME + TIMELINE + 3D GLASS FOLDERS
+         ==================================================================== -->
+    <div class="dark-topo-zone">
+      <section class="about-section" id="about">
+        <div class="container">
+          <h2 class="section-heading-dark reveal" data-i18n="about.title">Tentang Saya</h2>
+
+          <!-- 3-Column Intro + Cursor-Following X-Ray Spotlight Portrait -->
+          <div class="about-3col reveal">
+            <div class="about-left">
+              <span class="hi-blue" data-i18n="about.hi">Halo, saya</span>
+              <h3 class="hero-name">Muhammad<br />Hapit<br /></h3>
+              <button class="btn-blue" id="open-cv-btn" type="button">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                <span data-i18n="about.viewCv">Lihat Profil</span>
+              </button>
+            </div>
+
+            <div class="portrait-stage">
+              <div class="portrait-back-glow" aria-hidden="true"></div>
+              <div class="portrait-spotlight" id="portrait-spotlight">
+                <img src="./assets/images/portrait-cutout.png" alt="Muhammad Hapit" />
+                <img class="portrait-xray-layer" src="./assets/images/portrait-cyber.png" alt="" aria-hidden="true" />
+                <div class="portrait-xray-grid" aria-hidden="true"></div>
+                <div class="spotlight-ring" aria-hidden="true">
+                  <span class="spotlight-hud-tag">X-RAY</span>
+                </div>
+              </div>
+              <span class="spotlight-hint">
+                <span class="pulse-dot"></span>
+                <span data-i18n="about.spotlightHint">Arahkan kursor ke foto • X-Ray Mode</span>
+              </span>
+            </div>
+
+            <div class="about-right">
+              <p data-i18n="about.bio1" data-i18n-html="true"></p>
+              <p data-i18n="about.bio2" data-i18n-html="true"></p>
+              <div class="lang-chips" id="lang-chips"></div>
+              <a class="btn-blue" href="#portfolio">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span data-i18n="about.viewProjects">Lihat Proyek</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Numbered Interactive Education & Experience Timeline -->
+          <div class="timeline-grid reveal">
+            <div class="timeline-col">
+              <h3 class="timeline-col-title" data-i18n="about.educationTitle">Pendidikan</h3>
+              <div class="numbered-timeline" id="edu-timeline"></div>
+              <div class="edu-focus-card" id="edu-focus-card"></div>
+            </div>
+            <div class="timeline-col">
+              <h3 class="timeline-col-title" data-i18n="about.experienceTitle">Pengalaman</h3>
+              <div class="numbered-timeline" id="exp-timeline"></div>
+            </div>
+          </div>
+
+          <!-- 3 Interactive 3D Frosted Glass Folders (Hover to Fan Out Papers!) -->
+          <div class="folders-grid reveal" id="folders-grid"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ====================================================================
+         3. GIANT "PORTFOLIO" DARK -> LIGHT ZOOM PORTAL (Smooth & Tight!)
+         ==================================================================== -->
+    <section class="portal-transition" id="portal-transition" aria-hidden="true">
+      <div class="portal-sticky">
+        <div class="portal-word" id="portal-word" data-i18n="portfolio.portalWord">PORTFOLIO</div>
+        <div class="portal-flash" id="portal-flash"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. LIGHT TOPOGRAPHIC ZONE — PORTFOLIO + SCATTERED COLLAGE + CONTACT
+         ==================================================================== -->
+    <div class="light-topo-zone" id="light-topo-zone">
+
+      <!-- Portfolio Section -->
+      <section class="portfolio-section" id="portfolio">
+        <div class="container">
+          <div class="portfolio-header reveal">
+            <h2 class="section-heading-light" data-i18n="portfolio.sectionTitle">Portofolio</h2>
+            <div class="light-tabs" id="light-tabs" role="tablist">
+              <div class="light-tabs-indicator" id="light-tabs-indicator" aria-hidden="true"></div>
+              <button class="light-tab-btn active" type="button" role="tab" data-tab="projects">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                <span data-i18n="portfolio.tabs.projects">Proyek</span>
+              </button>
+              <button class="light-tab-btn" type="button" role="tab" data-tab="certificates">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                <span data-i18n="portfolio.tabs.certificates">Sertifikat</span>
+              </button>
+              <button class="light-tab-btn" type="button" role="tab" data-tab="awards">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                <span data-i18n="portfolio.tabs.awards">Penghargaan</span>
+              </button>
+              <button class="light-tab-btn" type="button" role="tab" data-tab="tech">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                <span data-i18n="portfolio.tabs.tech">Tech Stack</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="portfolio-stage" class="reveal"></div>
+        </div>
+      </section>
+
+      <!-- Scroll-Driven Floating Scattered Collage + Spotify Playlist -->
+      <section class="collage-section">
+        <div class="container">
+          <div class="collage-header reveal">
+            <span class="eyebrow-pill" data-i18n="portfolio.collageEyebrow">EXPERIMENT ARCHIVE</span>
+            <h2 class="section-heading-light" data-i18n="portfolio.collageTitle">Quiet Mind. Loud Creations.</h2>
+          </div>
+
+          <div class="collage-stage" id="collage-stage">
+            <div class="scatter-card" data-tx="-330" data-ty="-44" data-rot="-11" style="z-index:2">
+              <div class="scatter-img-wrap">
+                <img src="./assets/images/project-netpulse.svg" alt="NetPulse Monitor" loading="lazy" />
+              </div>
+              <div class="scatter-caption">NetPulse • TKJ Lab</div>
+            </div>
+            <div class="scatter-card" data-tx="-162" data-ty="76" data-rot="-6" style="z-index:3">
+              <div class="scatter-img-wrap">
+                <img src="./assets/images/cert-cisco.svg" alt="Cisco Packet Tracer" loading="lazy" />
+              </div>
+              <div class="scatter-caption">Cisco Packet Tracer</div>
+            </div>
+            <div class="scatter-card is-portrait" data-tx="0" data-ty="-22" data-rot="2" style="z-index:5">
+              <div class="scatter-img-wrap">
+                <img src="./assets/images/portrait-raw.jpg" alt="Muhammad Hapit Arrafie" loading="lazy" />
+              </div>
+              <div class="scatter-caption">Hapit • SMK Bina Rahayu</div>
+            </div>
+            <div class="scatter-card" data-tx="172" data-ty="66" data-rot="7" style="z-index:4">
+              <div class="scatter-img-wrap">
+                <img src="./assets/images/project-auralabs.svg" alt="AuraLabs Studio" loading="lazy" />
+              </div>
+              <div class="scatter-caption">AuraLabs • UI/UX Lab</div>
+            </div>
+            <div class="scatter-card" data-tx="330" data-ty="-42" data-rot="12" style="z-index:2">
+              <div class="scatter-img-wrap">
+                <img src="./assets/images/cert-fiber.svg" alt="Wireless & Fiber Optic" loading="lazy" />
+              </div>
+              <div class="scatter-caption">Wireless &amp; Fiber Optic</div>
+            </div>
+          </div>
+
+          <!-- Spotify Playlist Showcase -->
+          <div class="spotify-light-card reveal">
+            <div class="spotify-light-copy">
+              <span class="eyebrow-pill" data-i18n="portfolio.musicEyebrow">SOUNDTRACK CODING</span>
+              <h3>
+                <span style="color:#0f172a" data-i18n="portfolio.musicTitleTop">A little music.</span>
+                <span data-i18n="portfolio.musicTitleAccent">A lot of ideas.</span>
+              </h3>
+              <p data-i18n="portfolio.musicDesc"></p>
+              <a class="btn-blue" href="https://open.spotify.com/playlist/2GFDf0TkjZ9GaRqb3PFeex?si=5b2c0ec6fced445a" target="_blank" rel="noopener noreferrer">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+                <span data-i18n="portfolio.musicBtn">Buka di Spotify</span>
+              </a>
+            </div>
+            <div class="spotify-embed-box">
+              <iframe
+                title="Spotify Playlist Muhammad Hapit Arrafie"
+                src="https://open.spotify.com/embed/playlist/2GFDf0TkjZ9GaRqb3PFeex?utm_source=generator&theme=0"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Guestbook Section -->
+      <section class="contact-section" id="contact">
+        <div class="container">
+          <div class="contact-2col reveal">
+            <!-- Left Column: Hubungi Form + Find Me -->
+            <div class="contact-col">
+              <div class="light-card">
+                <div class="card-title-row">
+                  <h3 data-i18n="contact.formTitle">Hubungi</h3>
+                </div>
+                <p class="card-subtitle" data-i18n="contact.formSub">Ada yang mau didiskusikan atau ide eksperimen bareng? Langsung kirim pesan aja ya!</p>
+
+                <form id="contact-form">
+                  <div class="field">
+                    <label for="contact-name" data-i18n="contact.nameLabel">Nama</label>
+                    <input class="field-input" id="contact-name" type="text" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Nama Anda" />
+                  </div>
+                  <div class="field">
+                    <label for="contact-email" data-i18n="contact.emailLabel">Email</label>
+                    <input class="field-input" id="contact-email" type="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="Email Anda" />
+                  </div>
+                  <div class="field">
+                    <label for="contact-msg" data-i18n="contact.msgLabel">Pesan</label>
+                    <textarea class="field-textarea" id="contact-msg" required data-i18n-placeholder="contact.msgPlaceholder" placeholder="Pesan Anda"></textarea>
+                  </div>
+                  <button class="btn-blue btn-full" type="submit">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    <span data-i18n="contact.sendBtn">Kirim Pesan</span>
+                  </button>
+                </form>
+              </div>
+
+              <div class="light-card light-card--stretch">
+                <div class="card-title-row">
+                  <h3 data-i18n="contact.findMeTitle">Temukan Saya</h3>
+                </div>
+                <div class="find-me-list">
+                  <a class="social-row" href="https://instagram.com/fggfcxxf3" target="_blank" rel="noopener noreferrer">
+                    <div class="social-row-left">
+                      <div class="social-icon-box ig">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                      </div>
+                      <div>
+                        <div class="social-row-name">Instagram</div>
+                        <div class="social-row-handle">@fggfcxxf3</div>
+                      </div>
+                    </div>
+                    <svg class="social-row-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+
+                  <a class="social-row" href="https://tiktok.com/@onlyl0vemybaby" target="_blank" rel="noopener noreferrer">
+                    <div class="social-row-left">
+                      <div class="social-icon-box tt">
+                        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                      </div>
+                      <div>
+                        <div class="social-row-name">TikTok</div>
+                        <div class="social-row-handle">@onlyl0vemybaby</div>
+                      </div>
+                    </div>
+                    <svg class="social-row-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+
+                  <a class="social-row" href="https://github.com/simpzer7" target="_blank" rel="noopener noreferrer">
+                    <div class="social-row-left">
+                      <div class="social-icon-box gh">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                      </div>
+                      <div>
+                        <div class="social-row-name">GitHub</div>
+                        <div class="social-row-handle">@simpzer7</div>
+                      </div>
+                    </div>
+                    <svg class="social-row-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Tulis Komentar + Live Komentar List -->
+            <div class="contact-col">
+              <div class="light-card">
+                <div class="card-title-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <h3 data-i18n="contact.writeCommentTitle">Tulis Komentar</h3>
+                </div>
+                <form id="comment-form" style="margin-top:16px">
+                  <div class="field">
+                    <label for="comment-name" data-i18n="contact.nameLabel">Nama</label>
+                    <input class="field-input" id="comment-name" type="text" required maxlength="40" data-i18n-placeholder="contact.commentNamePlaceholder" placeholder="Masukkan nama kamu" />
+                  </div>
+                  <div class="field">
+                    <label for="comment-text" data-i18n="contact.commentLabel">Komentar</label>
+                    <textarea class="field-textarea" id="comment-text" required maxlength="400" data-i18n-placeholder="contact.commentPlaceholder" placeholder="Tulis komentar kamu di sini..."></textarea>
+                  </div>
+                  <div class="field">
+                    <label data-i18n="contact.avatarLabel">Foto Profil (opsional)</label>
+                    <label class="upload-drop" for="comment-avatar-input">
+                      <span class="upload-drop-label">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                        <span data-i18n="contact.avatarBtn">Pilih Foto Profil</span>
+                      </span>
+                      <span class="upload-drop-hint" data-i18n="contact.avatarHint">Maks. ukuran file: 5MB</span>
+                    </label>
+                    <input id="comment-avatar-input" type="file" accept="image/*" hidden />
+                    <div class="avatar-preview-bar" id="avatar-preview-bar">
+                      <img id="avatar-preview-img" src="" alt="Preview" />
+                      <span id="avatar-preview-name"></span>
+                      <button class="avatar-remove-btn" id="avatar-remove-btn" type="button" data-i18n="contact.removeAvatarBtn">Hapus</button>
+                    </div>
+                  </div>
+                  <button class="btn-blue btn-full" type="submit">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    <span data-i18n="contact.commentSendBtn">Kirim Komentar</span>
+                  </button>
+                </form>
+              </div>
+
+              <div class="light-card light-card--stretch">
+                <div class="card-title-row">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  <h3 data-i18n="contact.commentsListTitle">Komentar</h3>
+                  <span class="count-pill" id="comments-count">(2)</span>
+                </div>
+                <div class="comments-stack" id="comments-stack"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Minimal Light Footer -->
+      <footer class="light-footer">
+        <div class="container">
+          <div class="light-footer-row">
+            <p class="footer-copy">© 2026 Muhammad Hapit (Hapit.Dev). All Rights Reserved.</p>
+            <button class="back-top-btn" id="back-top-btn" type="button">
+              <span data-i18n="footer.backToTop">Kembali ke Atas</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+            </button>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ======================================================================
+       MODALS: PROJECT DETAIL / CERTIFICATE LIGHTBOX / PROFILE CV SUMMARY
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-modal-backdrop" role="dialog" aria-modal="true">
+    <div class="detail-modal">
+      <div class="detail-modal-top">
+        <button class="modal-close-pill" type="button" data-close-modal>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <span data-i18n="portfolio.backBtn">Kembali</span>
+        </button>
+      </div>
+      <div class="detail-modal-grid">
+        <div>
+          <h2 id="detail-title">Project</h2>
+          <p id="detail-desc"></p>
+          <div style="font-size:0.86rem;font-weight:700;color:#60a5fa;margin-bottom:10px;font-family:var(--font-mono)" data-i18n="portfolio.techUsed">Teknologi yang Digunakan</div>
+          <div class="detail-pills" id="detail-pills"></div>
+          <a class="btn-blue" id="detail-github" href="https://github.com/simpzer7" target="_blank" rel="noopener noreferrer">
+            <span id="detail-github-label">Lihat di GitHub</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+        <div class="detail-img-frame">
+          <img id="detail-img" src="" alt="Project Preview" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="lightbox-backdrop" role="dialog" aria-modal="true">
+    <div class="lightbox-box">
+      <button class="lightbox-x" type="button" data-close-modal aria-label="Tutup">×</button>
+      <img id="lightbox-img" src="" alt="Certificate Preview" />
+    </div>
+  </div>
+
+   <div class="modal-backdrop" id="cv-modal-backdrop" role="dialog" aria-modal="true">
+    <div class="cv-modal">
+      <div class="detail-modal-top" style="margin-bottom:14px">
+        <div>
+          <h3 style="font-family:var(--font-display);font-size:1.5rem" data-i18n="cvModal.title">Ringkasan Profil &amp; CV</h3>
+          <p style="font-size:0.86rem;color:#94a3b8" data-i18n="cvModal.subtitle">Muhammad Hapit — Junior Network Engineer &amp; Siswa TJKT</p>
+        </div>
+        <button class="modal-close-pill" type="button" data-close-modal data-i18n="cvModal.close">Tutup</button>
+      </div>
+      <div class="cv-grid">
+        <div class="cv-block">
+          <h4 data-i18n="cvModal.eduHeading">Pendidikan</h4>
+          <p><strong>SMK Bina Rahayu</strong> (2025 – 2028) • TJKT<br /><strong>SMP 1 Rajabasa</strong> (2022 – 2025)</p>
+        </div>
+        <div class="cv-block">
+          <h4 data-i18n="cvModal.specHeading">Spesialisasi</h4>
+          <p>Junior Network Engineer • Routing &amp; Switching<br />LAN/WAN Infrastructure • Hardware &amp; OS</p>
+        </div>
+        <div class="cv-block">
+          <h4 data-i18n="cvModal.stackHeading">Keahlian Teknis</h4>
+          <p>MikroTik RouterOS, Cisco Packet Tracer, Wi-Fi &amp; AP, Subnetting, RJ45 Crimping, Windows &amp; Linux</p>
+        </div>
+        <div class="cv-block">
+          <h4 data-i18n="cvModal.langHeading">Bahasa &amp; Kontak</h4>
+          <p data-i18n="cvModal.langBody" data-i18n-html="true">Indonesia (Native), English (Profesional)<br />Depok • 0814-1021-1346 • muhammadhapit2010@gmail.com</p>
+        </div>
+      </div>
+      <a class="btn-blue btn-full" href="#contact" data-close-modal data-i18n="cvModal.contactCta">Hubungi Muhammad Hapit</a>
+    </div>
+  </div>
+
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

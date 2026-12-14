@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b18"/>
+      <stop offset="50%" stop-color="#081226"/>
+      <stop offset="100%" stop-color="#040812"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chartGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1b33" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#091121" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+  <rect width="1200" height="750" fill="url(#glow2)"/>
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-opacity="0.32" stroke-width="1">
+    <path d="M0 150 H1200 M0 300 H1200 M0 450 H1200 M0 600 H1200 M200 0 V750 M400 0 V750 M600 0 V750 M800 0 V750 M1000 0 V750"/>
+  </g>
+  <!-- Browser Window Frame -->
+  <rect x="64" y="54" width="1072" height="642" rx="22" fill="#070e1d" stroke="#1e3a8a" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="64" y="54" width="1072" height="48" rx="22" fill="#0b1529"/>
+  <rect x="64" y="84" width="1072" height="18" fill="#0b1529"/>
+  <line x1="64" y1="102" x2="1136" y2="102" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Window Dots -->
+  <circle cx="96" cy="78" r="6" fill="#ef4444" fill-opacity="0.85"/>
+  <circle cx="118" cy="78" r="6" fill="#f59e0b" fill-opacity="0.85"/>
+  <circle cx="140" cy="78" r="6" fill="#22c55e" fill-opacity="0.85"/>
+  <rect x="440" y="67" width="320" height="22" rx="11" fill="#0f172a" stroke="#1e293b"/>
+  <text x="600" y="82" text-anchor="middle" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">netpulse.nazher.dev/topology</text>
+
+  <!-- Header Row -->
+  <text x="104" y="150" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="800">NetPulse Monitor</text>
+  <text x="104" y="176" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="14">Real-Time TKJ Network Topology &amp; Latency Telemetry</text>
+  <rect x="945" y="128" width="150" height="34" rx="17" fill="#052e16" stroke="#22c55e" stroke-opacity="0.5"/>
+  <circle cx="968" cy="145" r="5" fill="#22c55e"/>
+  <text x="982" y="150" fill="#86efac" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">24 Nodes Online</text>
+
+  <!-- 3 KPI Cards -->
+  <g transform="translate(104, 204)">
+    <rect width="308" height="106" rx="16" fill="url(#cardBg)" stroke="#1e3a8a" stroke-opacity="0.5"/>
+    <text x="22" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1">AVG LATENCY</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">4.2 <tspan font-size="16" fill="#38bdf8">ms</tspan></text>
+    <rect x="220" y="24" width="66" height="24" rx="12" fill="#0c4a6e" fill-opacity="0.6"/>
+    <text x="253" y="40" text-anchor="middle" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">OPTIMAL</text>
+  </g>
+  <g transform="translate(442, 204)">
+    <rect width="308" height="106" rx="16" fill="url(#cardBg)" stroke="#1e3a8a" stroke-opacity="0.5"/>
+    <text x="22" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1">THROUGHPUT</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">942 <tspan font-size="16" fill="#60a5fa">Mbps</tspan></text>
+    <rect x="218" y="24" width="68" height="24" rx="12" fill="#172554"/>
+    <text x="252" y="40" text-anchor="middle" fill="#60a5fa" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">FIBER 1G</text>
+  </g>
+  <g transform="translate(780, 204)">
+    <rect width="316" height="106" rx="16" fill="url(#cardBg)" stroke="#1e3a8a" stroke-opacity="0.5"/>
+    <text x="22" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="1">PACKET LOSS</text>
+    <text x="22" y="76" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">0.00<tspan font-size="18" fill="#34d399">%</tspan></text>
+    <rect x="228" y="24" width="66" height="24" rx="12" fill="#064e3b" fill-opacity="0.7"/>
+    <text x="261" y="40" text-anchor="middle" fill="#34d399" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">STABLE</text>
+  </g>
+
+  <!-- Left Large Chart Card -->
+  <g transform="translate(104, 336)">
+    <rect width="600" height="324" rx="18" fill="url(#cardBg)" stroke="#1e293b"/>
+    <text x="26" y="40" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Live Bandwidth Traffic (VLAN 10 — LAB TKJ)</text>
+    <text x="26" y="62" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="12">RX / TX Real-Time Telemetry • Python Socket Stream</text>
+    <!-- Chart Lines -->
+    <g stroke="#1e293b" stroke-dasharray="4 4">
+      <line x1="26" y1="110" x2="574" y2="110"/>
+      <line x1="26" y1="170" x2="574" y2="170"/>
+      <line x1="26" y1="230" x2="574" y2="230"/>
+      <line x1="26" y1="286" x2="574" y2="286"/>
+    </g>
+    <path d="M26 250 C90 225, 130 140, 195 162 C260 184, 300 112, 365 135 C430 158, 480 96, 574 118 L574 286 L26 286 Z" fill="url(#chartGrad)"/>
+    <path d="M26 250 C90 225, 130 140, 195 162 C260 184, 300 112, 365 135 C430 158, 480 96, 574 118" fill="none" stroke="#3b82f6" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M26 268 C100 250, 155 215, 225 225 C295 235, 345 182, 415 196 C485 210, 520 172, 574 185" fill="none" stroke="#06b6d4" stroke-width="2.5" stroke-dasharray="6 4" stroke-linecap="round"/>
+    <circle cx="365" cy="135" r="7" fill="#3b82f6" stroke="#eff6ff" stroke-width="2.5"/>
+    <circle cx="480" cy="112" r="5" fill="#38bdf8"/>
+  </g>
+
+  <!-- Right Topology Map Card -->
+  <g transform="translate(728, 336)">
+    <rect width="368" height="324" rx="18" fill="url(#cardBg)" stroke="#1e293b"/>
+    <text x="24" y="40" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Active Topology</text>
+    <text x="24" y="62" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="12">Core Router &amp; Access Points</text>
+    <!-- Connections -->
+    <line x1="184" y1="126" x2="92" y2="215" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.7"/>
+    <line x1="184" y1="126" x2="184" y2="215" stroke="#06b6d4" stroke-width="2" stroke-opacity="0.8"/>
+    <line x1="184" y1="126" x2="276" y2="215" stroke="#3b82f6" stroke-width="2" stroke-opacity="0.7"/>
+    <!-- Core Node -->
+    <circle cx="184" cy="126" r="28" fill="#1d4ed8" fill-opacity="0.25" stroke="#3b82f6" stroke-width="2"/>
+    <text x="184" y="131" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="12" font-weight="700">CORE</text>
+    <!-- Leaf Nodes -->
+    <rect x="52" y="210" width="80" height="44" rx="10" fill="#0f172a" stroke="#2563eb" stroke-opacity="0.6"/>
+    <text x="92" y="230" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="11" font-weight="700">SW-TKJ1</text>
+    <text x="92" y="245" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="10">2ms</text>
+
+    <rect x="144" y="210" width="80" height="44" rx="10" fill="#0f172a" stroke="#06b6d4" stroke-opacity="0.6"/>
+    <text x="184" y="230" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="11" font-weight="700">AP-5GHz</text>
+    <text x="184" y="245" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="10">4ms</text>
+
+    <rect x="236" y="210" width="80" height="44" rx="10" fill="#0f172a" stroke="#2563eb" stroke-opacity="0.6"/>
+    <text x="276" y="230" text-anchor="middle" fill="#f8fafc" font-family="monospace" font-size="11" font-weight="700">OLT-FO</text>
+    <text x="276" y="245" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="10">1ms</text>
+
+    <rect x="24" y="274" width="320" height="32" rx="8" fill="#091326" stroke="#1e293b"/>
+    <text x="40" y="294" fill="#94a3b8" font-family="monospace" font-size="11">$ ping 192.168.10.1 --ttl=64 [OK]</text>
+  </g>
+</svg>

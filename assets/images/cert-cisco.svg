@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850">
+  <defs>
+    <linearGradient id="c1bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="c1ribbon" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="850" fill="url(#c1bg)"/>
+  <!-- Outer & Inner Border -->
+  <rect x="34" y="34" width="1132" height="782" rx="14" fill="#ffffff" stroke="#0284c7" stroke-width="4"/>
+  <rect x="52" y="52" width="1096" height="746" rx="8" fill="none" stroke="#bae6fd" stroke-width="2"/>
+  <!-- Left Accent Ribbon -->
+  <path d="M34 34 H200 L145 816 H34 Z" fill="url(#c1ribbon)"/>
+  <!-- Geometric Pattern on Ribbon -->
+  <circle cx="95" cy="145" r="46" fill="#ffffff" fill-opacity="0.16"/>
+  <g transform="translate(65, 118)" stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+    <line x1="6" y1="36" x2="6" y2="22"/>
+    <line x1="18" y1="44" x2="18" y2="10"/>
+    <line x1="30" y1="50" x2="30" y2="2"/>
+    <line x1="42" y1="44" x2="42" y2="10"/>
+    <line x1="54" y1="36" x2="54" y2="22"/>
+  </g>
+  <!-- Seal -->
+  <circle cx="100" cy="680" r="48" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+  <text x="100" y="676" text-anchor="middle" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800">VERIFIED</text>
+  <text x="100" y="694" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700">NETACAD</text>
+
+  <!-- Main Certificate Content -->
+  <text x="246" y="138" fill="#0284c7" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="4">CISCO NETWORKING ACADEMY</text>
+  <text x="246" y="210" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="48" font-weight="900">Certificate of Completion</text>
+  <rect x="246" y="236" width="140" height="5" rx="2.5" fill="#2563eb"/>
+
+  <text x="246" y="308" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="20">Diberikan dengan bangga kepada:</text>
+  <text x="246" y="382" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="800">Muhammad Nazher Arrafie</text>
+  <line x1="246" y1="406" x2="940" y2="406" stroke="#cbd5e1" stroke-width="2"/>
+
+  <text x="246" y="468" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="22">Atas keberhasilan menyelesaikan pelatihan &amp; simulasi jaringan:</text>
+  <text x="246" y="520" fill="#1d4ed8" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">Cisco Packet Tracer</text>
+  <text x="246" y="560" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="20">Network Simulation, VLAN Switching, Subnetting &amp; Routing Fundamentals</text>
+
+  <!-- Footer Signatures -->
+  <line x1="246" y1="704" x2="490" y2="704" stroke="#64748b" stroke-width="2"/>
+  <text x="246" y="734" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Program Keahlian TKJ</text>
+  <text x="246" y="756" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="14">SMK Bina Rahayu • 2025/2026</text>
+
+  <line x1="740" y1="704" x2="984" y2="704" stroke="#64748b" stroke-width="2"/>
+  <text x="740" y="734" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Credential ID</text>
+  <text x="740" y="756" fill="#64748b" font-family="monospace" font-size="14">CPT-TKJ-2026-NAZHER</text>
+</svg>

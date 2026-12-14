@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850">
+  <defs>
+    <linearGradient id="c2bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071126"/>
+      <stop offset="50%" stop-color="#0d1e42"/>
+      <stop offset="100%" stop-color="#050b18"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="850" fill="url(#c2bg)"/>
+  <!-- Border Frame -->
+  <rect x="36" y="36" width="1128" height="778" rx="16" fill="none" stroke="url(#gold)" stroke-width="3.5"/>
+  <rect x="54" y="54" width="1092" height="742" rx="10" fill="none" stroke="#1e3a8a" stroke-width="1.5"/>
+
+  <!-- Decorative Fiber Light Beams -->
+  <path d="M54 680 Q400 540 1146 660" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="3"/>
+  <path d="M54 710 Q450 580 1146 700" fill="none" stroke="#3b82f6" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Top Badge -->
+  <rect x="440" y="96" width="320" height="40" rx="20" fill="#172554" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="600" y="122" text-anchor="middle" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800" letter-spacing="3">COMPETENCY CERTIFICATE</text>
+
+  <!-- Title -->
+  <text x="600" y="218" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="48" font-weight="900">Sertifikat Kompetensi</text>
+  <text x="600" y="264" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="19">Teknik Komputer dan Jaringan (TKJ) — SMK Bina Rahayu</text>
+
+  <!-- Recipient -->
+  <text x="600" y="346" text-anchor="middle" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="18">Menyatakan bahwa:</text>
+  <text x="600" y="418" text-anchor="middle" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="46" font-weight="800">Muhammad Nazher Arrafie</text>
+  <rect x="340" y="440" width="520" height="3" rx="1.5" fill="url(#gold)"/>
+
+  <!-- Course Name -->
+  <text x="600" y="502" text-anchor="middle" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="19">Telah dinyatakan kompeten dalam bidang:</text>
+  <text x="600" y="558" text-anchor="middle" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="36" font-weight="800">Wireless &amp; Fiber Optic</text>
+  <text x="600" y="598" text-anchor="middle" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="19">Instalasi Jaringan Nirkabel, Splicing Fiber Optic &amp; Konfigurasi Access Point</text>
+
+  <!-- Bottom Meta -->
+  <text x="150" y="726" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Divisi Infrastruktur Jaringan</text>
+  <text x="150" y="750" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="14">Tahun Ajaran 2025/2026</text>
+
+  <circle cx="600" cy="720" r="38" fill="#172554" stroke="#38bdf8" stroke-width="2.5"/>
+  <text x="600" y="725" text-anchor="middle" fill="#7dd3fc" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800">TKJ</text>
+
+  <text x="1050" y="726" text-anchor="end" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">ID Sertifikat</text>
+  <text x="1050" y="750" text-anchor="end" fill="#64748b" font-family="monospace" font-size="14">WFO-2026-0891-MNA</text>
+</svg>

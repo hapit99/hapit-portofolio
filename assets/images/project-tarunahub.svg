@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040914"/>
+      <stop offset="50%" stop-color="#09152c"/>
+      <stop offset="100%" stop-color="#050b16"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="72%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="btnBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg2)"/>
+  <rect width="1200" height="750" fill="url(#g2)"/>
+
+  <!-- Main Frame -->
+  <rect x="64" y="54" width="1072" height="642" rx="22" fill="#070f20" stroke="#1e3a8a" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Sidebar -->
+  <rect x="64" y="54" width="230" height="642" rx="22" fill="#0a1428"/>
+  <rect x="274" y="54" width="20" height="642" fill="#0a1428"/>
+  <line x1="294" y1="54" x2="294" y2="696" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Brand -->
+  <rect x="94" y="92" width="38" height="38" rx="10" fill="url(#btnBlue)"/>
+  <text x="113" y="117" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="800">T</text>
+  <text x="144" y="110" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="800">TarunaHub</text>
+  <text x="144" y="126" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="11">SMK Bina Rahayu</text>
+
+  <!-- Sidebar Menu -->
+  <rect x="88" y="168" width="182" height="42" rx="11" fill="#172554" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <text x="112" y="194" fill="#93c5fd" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700">Dashboard</text>
+  <text x="112" y="244" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500">Data Taruna TKJ</text>
+  <text x="112" y="292" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500">Absensi Apel</text>
+  <text x="112" y="340" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500">Agenda Ketarunaan</text>
+  <text x="112" y="388" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500">Laporan &amp; Rekap</text>
+
+  <!-- Right Main Content -->
+  <text x="336" y="116" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="800">Portal Data Ketarunaan &amp; TKJ</text>
+  <text x="336" y="142" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="14">Sistem Manajemen Terpusat • PHP + MySQL • Angkatan 2025/2026</text>
+  <rect x="944" y="94" width="152" height="40" rx="12" fill="url(#btnBlue)"/>
+  <text x="1020" y="119" text-anchor="middle" fill="#fff" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">+ Tambah Data</text>
+
+  <!-- Stat Row -->
+  <g transform="translate(336, 174)">
+    <rect width="240" height="104" rx="16" fill="#0d182f" stroke="#1e293b"/>
+    <text x="20" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">TOTAL TARUNA</text>
+    <text x="20" y="78" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">148</text>
+    <text x="108" y="76" fill="#34d399" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600">Aktif</text>
+  </g>
+  <g transform="translate(596, 174)">
+    <rect width="240" height="104" rx="16" fill="#0d182f" stroke="#1e293b"/>
+    <text x="20" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">KEHADIRAN APEL</text>
+    <text x="20" y="78" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">98.4%</text>
+  </g>
+  <g transform="translate(856, 174)">
+    <rect width="240" height="104" rx="16" fill="#0d182f" stroke="#1e293b"/>
+    <text x="20" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="600">KEGIATAN BULAN INI</text>
+    <text x="20" y="78" fill="#60a5fa" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="800">12</text>
+  </g>
+
+  <!-- Data Table Card -->
+  <g transform="translate(336, 304)">
+    <rect width="760" height="354" rx="18" fill="#0b1428" stroke="#1e293b"/>
+    <text x="26" y="42" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">Daftar Aktivitas &amp; Kehadiran Terbaru</text>
+    <line x1="24" y1="64" x2="736" y2="64" stroke="#1e293b"/>
+    <!-- Table Header -->
+    <text x="28" y="92" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">NAMA TARUNA</text>
+    <text x="278" y="92" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">JURUSAN</text>
+    <text x="450" y="92" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">KEGIATAN</text>
+    <text x="646" y="92" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700">STATUS</text>
+
+    <!-- Rows -->
+    <g font-family="Inter, system-ui, sans-serif" font-size="14">
+      <rect x="20" y="110" width="720" height="50" rx="10" fill="#101c36"/>
+      <text x="34" y="140" fill="#f1f5f9" font-weight="600">M. Nazher Arrafie</text>
+      <text x="278" y="140" fill="#94a3b8">TKJ • 2025/2026</text>
+      <text x="450" y="140" fill="#cbd5e1">Apel Pagi &amp; Lab</text>
+      <rect x="642" y="122" width="80" height="26" rx="13" fill="#064e3b"/>
+      <text x="682" y="139" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">Hadir</text>
+
+      <rect x="20" y="170" width="720" height="50" rx="10" fill="#0d162c"/>
+      <text x="34" y="200" fill="#f1f5f9" font-weight="600">Raka Pratama</text>
+      <text x="278" y="200" fill="#94a3b8">TKJ • 2025/2026</text>
+      <text x="450" y="200" fill="#cbd5e1">Latihan PBB</text>
+      <rect x="642" y="182" width="80" height="26" rx="13" fill="#064e3b"/>
+      <text x="682" y="199" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">Hadir</text>
+
+      <rect x="20" y="230" width="720" height="50" rx="10" fill="#101c36"/>
+      <text x="34" y="260" fill="#f1f5f9" font-weight="600">Dimas Aditya</text>
+      <text x="278" y="260" fill="#94a3b8">TKJ • 2025/2026</text>
+      <text x="450" y="260" fill="#cbd5e1">Piket Jaringan</text>
+      <rect x="642" y="242" width="80" height="26" rx="13" fill="#172554"/>
+      <text x="682" y="259" text-anchor="middle" fill="#60a5fa" font-size="12" font-weight="700">Tugas</text>
+
+      <rect x="20" y="290" width="720" height="50" rx="10" fill="#0d162c"/>
+      <text x="34" y="320" fill="#f1f5f9" font-weight="600">Fajar Nugroho</text>
+      <text x="278" y="320" fill="#94a3b8">TKJ • 2025/2026</text>
+      <text x="450" y="320" fill="#cbd5e1">Apel Sore</text>
+      <rect x="642" y="302" width="80" height="26" rx="13" fill="#064e3b"/>
+      <text x="682" y="319" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">Hadir</text>
+    </g>
+  </g>
+</svg>
